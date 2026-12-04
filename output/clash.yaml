@@ -7,7 +7,7 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: free-proxy-airport-v7
-generated-at: '2026-12-04T08:51:04.079235+00:00'
+generated-at: '2026-12-04T08:59:31.443265+00:00'
 proxies:
 - name: 🇯🇵 日本 | JPN 2
   server: 172.81.96.16
@@ -44,18 +44,6 @@ proxies:
   servername: www.apple.com
   client-fingerprint: chrome
   network: tcp
-  udp: true
-- name: 🇸🇬 新加坡 | SGP 2
-  server: 188.114.99.137
-  port: 80
-  type: vless
-  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
-  tls: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: sg2.encryzon.com
   udp: true
 - name: 🇯🇵 日本 | JPN
   server: 193.111.30.37
@@ -135,13 +123,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 意大利 | ITA 2
-  server: 202.50.253.45
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇮🇹 意大利 | ITA 8
   server: 217.60.57.76
   port: 8443
@@ -155,6 +136,13 @@ proxies:
   servername: glyphs.larchstatic.com
   client-fingerprint: firefox
   network: tcp
+  udp: true
+- name: 🇮🇹 意大利 | ITA 2
+  server: 202.50.253.45
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇳🇱 荷兰 | NLD
   server: nl.alpheratzz.org
@@ -357,13 +345,6 @@ proxies:
     host: mama147.baklajann.ru
     mode: auto
   udp: true
-- name: 🇩🇪 德国 | DEU 9
-  server: 8.211.50.195
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
 - name: 🇳🇱 荷兰 | NLD 2
   server: 185.134.203.106
   port: 443
@@ -377,6 +358,25 @@ proxies:
   servername: api.vk.me
   client-fingerprint: firefox
   network: tcp
+  udp: true
+- name: 🇩🇪 德国 | DEU 9
+  server: 8.211.50.195
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇳🇱 荷兰 | NLD 3
+  server: 201.34.142.108
+  port: 443
+  type: vless
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  tls: true
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /assets/nlrelay01/
+    mode: auto
   udp: true
 - type: ss
   name: ❓未知丨yoyapai.com
@@ -428,15 +428,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- type: ss
-  name: ❓未知丨yoyapai.com (10)
-  server: 47.254.128.109
-  port: 443
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  cipher: 2022-blake3-chacha20-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: false
 - name: 🇪🇸 西班牙 | ESP
   server: cdn-411225.poiskfilma.org
   port: 443
@@ -453,6 +444,15 @@ proxies:
     sc-max-each-post-bytes: 16384
     sc-min-posts-interval-ms: 10
   udp: true
+- type: ss
+  name: ❓未知丨yoyapai.com (10)
+  server: 47.254.128.109
+  port: 443
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: 2022-blake3-chacha20-poly1305
+  udp: true
+  tls: false
+  skip-cert-verify: false
 proxy-groups:
 - name: AUTO-FAST
   type: url-test
@@ -460,15 +460,14 @@ proxy-groups:
   - 🇯🇵 日本 | JPN 2
   - 🇸🇬 新加坡 | SGP 3
   - 🇭🇰 香港 | HKG
-  - 🇸🇬 新加坡 | SGP 2
   - 🇯🇵 日本 | JPN
   - 🇺🇸 美国 | USA 5
   - 🇺🇸 美国 | USA 2
   - 🇩🇪 德国 | DEU 2
   - 🇳🇱 荷兰 | NLD 8
   - 🇮🇹 意大利 | ITA 10
-  - 🇮🇹 意大利 | ITA 2
   - 🇮🇹 意大利 | ITA 8
+  - 🇮🇹 意大利 | ITA 2
   - 🇳🇱 荷兰 | NLD
   - 🇱🇹 立陶宛 | LTU
   - 🇮🇹 意大利 | ITA 6
@@ -486,15 +485,16 @@ proxy-groups:
   - 🇩🇪 德国 | DEU 4
   - 🇲🇾 马来西亚 | MYS
   - 🇫🇷 法国 | FRA
-  - 🇩🇪 德国 | DEU 9
   - 🇳🇱 荷兰 | NLD 2
+  - 🇩🇪 德国 | DEU 9
+  - 🇳🇱 荷兰 | NLD 3
   - ❓未知丨yoyapai.com
   - 🇬🇧 英国 | GBR
   - 🇮🇹 意大利 | ITA 3
   - 🇳🇱 荷兰 | NLD 5
   - 🇮🇹 意大利2
-  - ❓未知丨yoyapai.com (10)
   - 🇪🇸 西班牙 | ESP
+  - ❓未知丨yoyapai.com (10)
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: HK-POOL
@@ -520,13 +520,13 @@ proxy-groups:
 - name: AI-POOL
   type: url-test
   proxies:
-  - 🇫🇷 法国 | FRA
   - 🇩🇪 德国 | DEU 6
-  - 🇮🇹 意大利 | ITA 2
-  - 🇮🇹 意大利 | ITA 6
-  - 🇮🇹 意大利2
-  - ❓未知丨yoyapai.com (10)
   - ❓未知丨yoyapai.com
+  - 🇮🇹 意大利
+  - 🇮🇹 意大利2
+  - 🇮🇹 意大利 | ITA 2
+  - 🇮🇹 意大利 | ITA 5
+  - 🇮🇹 意大利 | ITA 9
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: FALLBACK
