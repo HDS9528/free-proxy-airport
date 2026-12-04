@@ -37,14 +37,12 @@ MAX_WORKERS = int(os.getenv("FREE_PROXY_AIRPORT_MAX_WORKERS", "24"))
 MAX_CANDIDATES = int(os.getenv("FREE_PROXY_AIRPORT_MAX_CANDIDATES", "0"))
 
 SOURCE_GROUPS = [
-    {
-        "name": "openRunner clash-freenode",
-        "primary": "https://raw.githubusercontent.com/openRunner/clash-freenode/main/sub.yaml",
-        "fallbacks": [
-            "https://raw.githubusercontent.com/openRunner/clash-freenode/main/clash.yaml",
-            "https://raw.githubusercontent.com/openrunner/clash-freenode/main/clash.yaml",
-        ],
-    },
+{
+    "name": "openRunner clash-freenode",
+    "primary": "https://clash.gsyy.eu.org/",
+    "fallbacks": []
+},
+
     {
         "name": "snakem982 proxypool",
         "primary": "https://raw.githubusercontent.com/snakem982/proxypool/main/clash.yaml",
