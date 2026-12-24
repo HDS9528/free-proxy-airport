@@ -7,7 +7,7 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: free-proxy-airport-v7
-generated-at: '2026-12-24T15:26:08.950562+00:00'
+generated-at: '2026-12-24T21:01:10.072895+00:00'
 proxies:
 - name: 🇸🇬 新加坡 | SGP 5
   server: 172.64.150.17
@@ -81,8 +81,8 @@ proxies:
       Host: xx.jimobenpao.com
   udp: true
 - type: vmess
-  name: 🇺🇸US美国
-  server: 158.173.6.208
+  name: 🇺🇸US美国 (4)
+  server: 158.173.4.208
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   cipher: auto
@@ -93,8 +93,8 @@ proxies:
   sni: xmfhlpy.com
   skip-cert-verify: false
 - type: vmess
-  name: 🇺🇸US美国 (4)
-  server: 158.173.4.208
+  name: 🇺🇸US美国
+  server: 158.173.6.208
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   cipher: auto
@@ -129,22 +129,6 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
-- name: 🇺🇸 美国 | USA 8
-  server: 104.18.94.107
-  port: 443
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  tls: true
-  alpn:
-  - http/1.1
-  servername: xx.jimobenpao.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-  udp: true
 - name: 🇺🇸 美国 | USA 16
   server: 172.66.0.172
   port: 443
@@ -161,6 +145,34 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
   udp: true
+- name: 🇺🇸 美国 | USA 8
+  server: 104.18.94.107
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  alpn:
+  - http/1.1
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  udp: true
+- name: 🇺🇸 美国 | USA 7
+  server: 137.175.82.41
+  port: 20022
+  type: hysteria
+  auth_str: dongtaiwang.com
+  auth-str: dongtaiwang.com
+  up: 11
+  down: 55
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
 - name: 🇺🇸 美国 | USA 6
   server: 104.17.139.125
   port: 443
@@ -191,18 +203,6 @@ proxies:
   client-fingerprint: random
   network: tcp
   udp: true
-- name: 🇺🇸 美国 | USA 7
-  server: 137.175.82.41
-  port: 20022
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
 - name: 🇺🇸 美国 | USA 4
   server: cu.877774.xyz
   port: 443
@@ -305,19 +305,6 @@ proxies:
   client-fingerprint: random
   network: tcp
   udp: true
-- name: 🇩🇪 德国 | DEU 2
-  server: 170.62.194.103
-  port: 443
-  type: vless
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: eb3f70d5c2adb308
-  servername: anytype.io
-  client-fingerprint: firefox
-  network: tcp
 - type: ss
   name: ❓未知丨yoyapai.com (11)
   server: 202.50.253.27
@@ -327,6 +314,22 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
+- name: 🇱🇺 卢森堡 | LUX
+  server: 172.67.67.89
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  alpn:
+  - http/1.1
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  udp: true
 - name: 🇪🇪 爱沙尼亚 | EST 2
   server: eaf8a1x.es18.fenwould.pics
   port: 443
@@ -353,22 +356,6 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🇱🇺 卢森堡 | LUX
-  server: 172.67.67.89
-  port: 443
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  tls: true
-  alpn:
-  - http/1.1
-  servername: xx.jimobenpao.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-  udp: true
 - type: ss
   name: 🇩🇪DE德国丨yoyapai.com (6)
   server: 202.50.253.72
@@ -378,21 +365,6 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- type: vless
-  name: 🇩🇪DE德国丨yoyapai.com
-  server: 170.62.194.102
-  port: 443
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: anytype.io
-  sni: anytype.io
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: eb3f70d5c2adb308
 - name: 🇧🇷 巴西 | BRA 5
   server: 151.244.213.42
   port: 11371
@@ -632,33 +604,22 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🇧🇷 巴西 | BRA 4
-  server: 151.244.213.24
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇱🇺 卢森堡 | LUX 2
+  server: 104.25.245.106
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
+  alpn:
+  - http/1.1
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
   udp: true
-- name: 🇰🇷 韩国 | KOR
-  server: 43.203.181.82
-  port: 8443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  udp: true
-- type: ss
-  name: ❓未知丨yoyapai.com (13)
-  server: 202.50.253.36
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
 - name: 🇮🇩 印尼 | IDN
   server: www.hltv.org
   port: 443
@@ -675,6 +636,26 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
   udp: true
+- name: 🇧🇷 巴西 | BRA 4
+  server: 151.244.213.24
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- type: ss
+  name: ❓未知丨yoyapai.com (13)
+  server: 202.50.253.36
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
 - name: 🇫🇷 法国 | FRA
   server: 163.172.117.163
   port: 36699
@@ -687,20 +668,6 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- name: 🇳🇱 荷兰 | NLD 2
-  server: 144.31.173.194
-  port: 8443
-  type: vless
-  uuid: 04ba63b1-be37-4feb-b7b4-d1cba7b94e15
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10
-    short-id: f28145401b4f633a
-  servername: ligastavok.ru
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
 - name: 🇹🇭 泰国 | THA
   server: hy0.kipfel.dev
   port: 33000
@@ -710,29 +677,6 @@ proxies:
   sni: hy0.kipfel.dev
   skip-cert-verify: true
   ports: 33000-39000
-  udp: true
-- name: 🇩🇪 德国 | DEU 9
-  server: 18.193.83.52
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇱🇺 卢森堡 | LUX 2
-  server: 104.25.245.106
-  port: 443
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  tls: true
-  alpn:
-  - http/1.1
-  servername: xx.jimobenpao.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
   udp: true
 - name: 🇩🇪 德国 | DEU
   server: 13.140.198.99
@@ -750,6 +694,23 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
+- name: 🇱🇻 拉脱维亚 | LVA
+  server: 144.31.174.188
+  port: 17443
+  type: vless
+  uuid: cbc642b4-1b87-4eab-aa3b-79ac296483ff
+  tls: true
+  reality-opts:
+    public-key: kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10
+    short-id: f28145401b4f633a
+  servername: www.samsung.com
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: www.samsung.com
+    mode: auto
+  udp: true
 - name: 🇧🇷 巴西 | BRA 6
   server: 151.244.213.27
   port: 19999
@@ -850,15 +811,15 @@ proxy-groups:
   - 🇸🇬 新加坡 | SGP 3
   - 🇯🇵JP日本丨yoyapai.com (4)
   - 🇸🇬 新加坡 | SGP 4
-  - 🇺🇸US美国
   - 🇺🇸US美国 (4)
+  - 🇺🇸US美国
   - 🇺🇸 美国 | USA 11
   - 🇺🇸 美国 | USA 9
-  - 🇺🇸 美国 | USA 8
   - 🇺🇸 美国 | USA 16
+  - 🇺🇸 美国 | USA 8
+  - 🇺🇸 美国 | USA 7
   - 🇺🇸 美国 | USA 6
   - 🇺🇸 美国 | USA 3
-  - 🇺🇸 美国 | USA 7
   - 🇺🇸 美国 | USA 4
   - 🇺🇸 美国 | USA 5
   - 🇺🇸 美国 | USA 10
@@ -867,13 +828,11 @@ proxy-groups:
   - 🇺🇸US美国 (2)
   - 🇺🇸 美国 | USA 12
   - 🇺🇸 美国 | USA 2
-  - 🇩🇪 德国 | DEU 2
   - ❓未知丨yoyapai.com (11)
+  - 🇱🇺 卢森堡 | LUX
   - 🇪🇪 爱沙尼亚 | EST 2
   - ❓未知丨yoyapai.com (12)
-  - 🇱🇺 卢森堡 | LUX
   - 🇩🇪DE德国丨yoyapai.com (6)
-  - 🇩🇪DE德国丨yoyapai.com
   - 🇧🇷 巴西 | BRA 5
   - 🇮🇹IT意大利丨yoyapai.com (3)
   - 🇳🇱 荷兰 | NLD
@@ -895,17 +854,15 @@ proxy-groups:
   - 🇧🇷 巴西 | BRA
   - 🇩🇪 德国 | DEU 4
   - 🇮🇹IT意大利丨yoyapai.com (2)
-  - 🇧🇷 巴西 | BRA 4
-  - 🇰🇷 韩国 | KOR
-  - ❓未知丨yoyapai.com (13)
-  - 🇮🇩 印尼 | IDN
-  - 🇫🇷 法国 | FRA
-  - 🇳🇱 荷兰 | NLD 2
-  - 🇹🇭 泰国 | THA
-  - 🇩🇪 德国 | DEU 9
   - 🇱🇺 卢森堡 | LUX 2
+  - 🇮🇩 印尼 | IDN
+  - 🇧🇷 巴西 | BRA 4
+  - ❓未知丨yoyapai.com (13)
+  - 🇫🇷 法国 | FRA
+  - 🇹🇭 泰国 | THA
   - 🇩🇪 德国 | DEU
   - ❓未知丨yoyapai.com (17)
+  - 🇱🇻 拉脱维亚 | LVA
   - 🇧🇷 巴西 | BRA 6
   - 🇫🇷 法国 | FRA 2
   - 🇳🇱 荷兰 | NLD 3
@@ -936,15 +893,15 @@ proxy-groups:
 - name: US-POOL
   type: url-test
   proxies:
-  - 🇺🇸US美国
   - 🇺🇸US美国 (4)
+  - 🇺🇸US美国
   - 🇺🇸 美国 | USA 11
   - 🇺🇸 美国 | USA 9
-  - 🇺🇸 美国 | USA 8
   - 🇺🇸 美国 | USA 16
+  - 🇺🇸 美国 | USA 8
+  - 🇺🇸 美国 | USA 7
   - 🇺🇸 美国 | USA 6
   - 🇺🇸 美国 | USA 3
-  - 🇺🇸 美国 | USA 7
   - 🇺🇸 美国 | USA 4
   - 🇺🇸 美国 | USA 5
   - 🇺🇸 美国 | USA 10
@@ -959,19 +916,18 @@ proxy-groups:
   type: url-test
   proxies:
   - 🇺🇸US美国 (4)
-  - 🇺🇸US美国 (2)
+  - 🇺🇸 美国 | USA 7
+  - 🇱🇺 卢森堡 | LUX 2
+  - 🇺🇸 美国 | USA 16
+  - 🇸🇬 新加坡 | SGP 7
+  - 🇮🇩 印尼 | IDN
+  - 🇱🇺 卢森堡 | LUX
   - 🇨🇦 加拿大 | CAN
   - 🇺🇸US美国
-  - 🇮🇩 印尼 | IDN
-  - 🇺🇸 美国 | USA 2
-  - 🇸🇬 新加坡 | SGP 4
+  - 🇺🇸US美国 (2)
+  - 🇺🇸 美国 | USA 15
   - 🇺🇸 美国 | USA 10
   - 🇺🇸 美国 | USA 14
-  - 🇸🇬 新加坡 | SGP 7
-  - 🇨🇦CA加拿大
-  - 🇱🇺 卢森堡 | LUX
-  - 🇺🇸 美国 | USA 5
-  - 🇺🇸 美国 | USA 9
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: FALLBACK
