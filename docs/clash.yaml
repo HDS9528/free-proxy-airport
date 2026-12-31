@@ -7,22 +7,8 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: free-proxy-airport-v7
-generated-at: '2026-12-31T00:53:51.198043+00:00'
+generated-at: '2026-12-31T11:56:15.367605+00:00'
 proxies:
-- name: 🇭🇰 香港 | HKG 2
-  server: 8.217.1.203
-  port: 8443
-  type: vless
-  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
-    short-id: 0bf55f64
-  servername: www.apple.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
 - name: 🇭🇰 香港 | HKG 3
   server: 152.175.12.244
   port: 55619
@@ -117,6 +103,19 @@ proxies:
   alpn:
   - h3
   udp: true
+- name: 🇺🇸 美国 | USA 3
+  server: 137.175.82.41
+  port: 25673
+  type: hysteria
+  auth_str: dongtaiwang.com
+  auth-str: dongtaiwang.com
+  up: 10
+  down: 50
+  protocol: udp
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
 - name: 🇺🇸 美国 | USA 7
   server: 95.181.173.109
   port: 443
@@ -132,19 +131,6 @@ proxies:
   xhttp-opts:
     path: /manifest/app
     host: cloudflare.com
-  udp: true
-- name: 🇺🇸 美国 | USA 3
-  server: 137.175.82.41
-  port: 25673
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 10
-  down: 50
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
   udp: true
 - name: 🇺🇸 美国 | USA 4
   server: 38.174.184.194
@@ -337,23 +323,6 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🇩🇪 德国 | DEU 16
-  server: r9.pythonmakemigreat.wiki
-  port: 8443
-  type: vless
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  tls: true
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-  servername: stream.study.golangwikito.cfd
-  client-fingerprint: safari
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: stream.study.golangwikito.cfd
-    mode: packet-up
-    x-padding-bytes: 100-500
-  udp: true
 - name: 🇮🇹 意大利 | ITA 2
   server: 202.50.253.87
   port: 11371
@@ -416,21 +385,6 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- type: vless
-  name: 🇨🇦CA加拿大丨yoyapai.com (14)
-  server: 104.21.70.21
-  port: 8080
-  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
-  udp: true
-  tls: false
-  servername: xstack.mahanfixe.workers.dev
-  sni: xstack.mahanfixe.workers.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /xiron
-    headers:
-      Host: xstack.mahanfixe.workers.dev
 - name: 🇩🇪 德国 | DEU 5
   server: 84.21.189.167
   port: 8443
@@ -460,20 +414,6 @@ proxies:
       Host:
       - tgju.org
   udp: true
-- type: vless
-  name: ❓未知丨yoyapai.com (52)
-  server: 104.17.136.102
-  port: 2087
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: rezanoori4295.pages.dev
 - name: 🇵🇱 波兰 | POL
   server: 151.115.89.11
   port: 6658
@@ -497,24 +437,6 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🇩🇪 德国 | DEU 6
-  server: r7.pythonmakemigreat.wiki
-  port: 8443
-  type: vless
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  tls: true
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    short-id: 40a4b9403abe554c
-  servername: cdn.study.golangwikito.cfd
-  client-fingerprint: safari
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: cdn.study.golangwikito.cfd
-    mode: packet-up
-    x-padding-bytes: 100-500
-  udp: true
 - type: vless
   name: 🇪🇸ES西班牙丨yoyapai.com
   server: 196.196.148.85
@@ -541,6 +463,17 @@ proxies:
   servername: xmfhlpy.com
   sni: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇮🇹 意大利 | ITA
+  server: 202.50.253.60
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
 - type: vmess
   name: 🇨🇦CA加拿大
   server: 178.93.212.8
@@ -553,17 +486,6 @@ proxies:
   servername: xmfhlpy.com
   sni: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇹 意大利 | ITA
-  server: 202.50.253.60
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
 - name: 🇨🇭 瑞士 | CHE
   server: 178.83.209.16
   port: 52014
@@ -577,23 +499,6 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   network: tcp
-- name: 🇩🇪 德国 | DEU 8
-  server: r8.pythonmakemigreat.wiki
-  port: 8443
-  type: vless
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  tls: true
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-  servername: cdn.study.golangwikito.cfd
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: cdn.study.golangwikito.cfd
-    mode: packet-up
-    x-padding-bytes: 100-500
-  udp: true
 - name: 🇵🇱 波兰 | POL 2
   server: 151.115.89.179
   port: 7382
@@ -667,13 +572,6 @@ proxies:
   client-fingerprint: firefox
   network: tcp
   udp: true
-- name: 🇩🇪 德国 | DEU 4
-  server: 47.87.181.176
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  udp: true
 - type: ss
   name: 🇮🇹IT意大利丨yoyapai.com (2)
   server: 202.50.253.81
@@ -742,22 +640,6 @@ proxies:
     host: 80cb66x.nl13.h1clayd.click
     mode: auto
   udp: true
-- type: vless
-  name: ❓未知丨yoyapai.com (59)
-  server: 172.67.74.177
-  port: 2083
-  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
-  udp: true
-  tls: true
-  servername: edge.yzkvm.top
-  sni: edge.yzkvm.top
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: edge.yzkvm.top
 - name: 🇩🇪 德国 | DEU
   server: 47.87.184.48
   port: 443
@@ -774,24 +656,6 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- type: vless
-  name: ❓未知丨yoyapai.com
-  server: 104.26.0.1
-  port: 443
-  uuid: e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f
-  udp: true
-  tls: true
-  servername: ezaccess-project-f62c30.pages.dev
-  sni: ezaccess-project-f62c30.pages.dev
-  skip-cert-verify: false
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /eyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
-    headers:
-      Host: ezaccess-project-f62c30.pages.dev
 - name: 🇫🇷 法国 | FRA 2
   server: drdrqex.omegagr.online
   port: 8443
@@ -877,7 +741,6 @@ proxy-groups:
 - name: AUTO-FAST
   type: url-test
   proxies:
-  - 🇭🇰 香港 | HKG 2
   - 🇭🇰 香港 | HKG 3
   - 🇭🇰 香港 | HKG
   - 🇯🇵JP日本丨yoyapai.com (4)
@@ -886,8 +749,8 @@ proxy-groups:
   - 🇺🇸US美国 (4)
   - 🇺🇸 美国 | USA 9
   - 🇺🇸 美国 | USA 6
-  - 🇺🇸 美国 | USA 7
   - 🇺🇸 美国 | USA 3
+  - 🇺🇸 美国 | USA 7
   - 🇺🇸 美国 | USA 4
   - 🇺🇸 美国 | USA 5
   - 🇺🇸 美国 | USA
@@ -903,41 +766,33 @@ proxy-groups:
   - 🇳🇱 荷兰 | NLD 8
   - ❓未知丨yoyapai.com (12)
   - 🇩🇪DE德国丨yoyapai.com (6)
-  - 🇩🇪 德国 | DEU 16
   - 🇮🇹 意大利 | ITA 2
   - 🇮🇹IT意大利丨yoyapai.com (3)
   - 🇳🇱 荷兰 | NLD
   - 🇳🇱 荷兰 | NLD 4
   - 🇮🇹IT意大利丨yoyapai.com (6)
-  - 🇨🇦CA加拿大丨yoyapai.com (14)
   - 🇩🇪 德国 | DEU 5
   - 🇩🇪 德国 | DEU 19
-  - ❓未知丨yoyapai.com (52)
   - 🇵🇱 波兰 | POL
   - ❓未知丨yoyapai.com (25)
-  - 🇩🇪 德国 | DEU 6
   - 🇪🇸ES西班牙丨yoyapai.com
   - 🇮🇹IT意大利
-  - 🇨🇦CA加拿大
   - 🇮🇹 意大利 | ITA
+  - 🇨🇦CA加拿大
   - 🇨🇭 瑞士 | CHE
-  - 🇩🇪 德国 | DEU 8
   - 🇵🇱 波兰 | POL 2
   - 🇫🇷 法国 | FRA 3
   - 🇩🇪 德国 | DEU 13
   - 🇩🇪 德国 | DEU 14
   - 🇸🇪 瑞典 | SWE
-  - 🇩🇪 德国 | DEU 4
   - 🇮🇹IT意大利丨yoyapai.com (2)
   - 🇬🇧 英国 | GBR 2
   - ❓未知丨yoyapai.com (13)
   - 🇳🇱 荷兰 | NLD 6
   - 🇫🇷 法国 | FRA
   - 🇳🇱 荷兰 | NLD 2
-  - ❓未知丨yoyapai.com (59)
   - 🇩🇪 德国 | DEU
   - ❓未知丨yoyapai.com (17)
-  - ❓未知丨yoyapai.com
   - 🇫🇷 法国 | FRA 2
   - 🇳🇱 荷兰 | NLD 3
   - ❓未知丨yoyapai.com (24)
@@ -949,7 +804,6 @@ proxy-groups:
 - name: HK-POOL
   type: url-test
   proxies:
-  - 🇭🇰 香港 | HKG 2
   - 🇭🇰 香港 | HKG 3
   - 🇭🇰 香港 | HKG
   url: http://www.gstatic.com/generate_204
@@ -968,8 +822,8 @@ proxy-groups:
   - 🇺🇸US美国 (4)
   - 🇺🇸 美国 | USA 9
   - 🇺🇸 美国 | USA 6
-  - 🇺🇸 美国 | USA 7
   - 🇺🇸 美国 | USA 3
+  - 🇺🇸 美国 | USA 7
   - 🇺🇸 美国 | USA 4
   - 🇺🇸 美国 | USA 5
   - 🇺🇸 美国 | USA
@@ -984,18 +838,16 @@ proxy-groups:
   type: url-test
   proxies:
   - 🇨🇦CA加拿大
-  - ❓未知丨yoyapai.com
   - 🇺🇸US美国 (2)
-  - ❓未知丨yoyapai.com (52)
-  - ❓未知丨yoyapai.com (59)
-  - 🇺🇸 美国 | USA 7
   - 🇺🇸US美国
   - 🇺🇸US美国 (4)
-  - 🇩🇪 德国 | DEU
   - 🇮🇹IT意大利丨yoyapai.com (3)
-  - 🇩🇪 德国 | DEU 4
+  - 🇮🇹IT意大利丨yoyapai.com (6)
+  - ❓未知丨yoyapai.com (24)
+  - 🇩🇪DE德国丨yoyapai.com (6)
   - ❓未知丨yoyapai.com (12)
-  - ❓未知丨yoyapai.com (17)
+  - 🇯🇵JP日本丨yoyapai.com (4)
+  - ❓未知丨yoyapai.com (11)
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: FALLBACK
